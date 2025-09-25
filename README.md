@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # E‑Commerce Database Schema
 
 This project defines a **relational database schema** for a simple e‑commerce platform using **MySQL**. It supports customers, products, categories, orders, payments, shipping, and reviews.
@@ -78,4 +78,4 @@ ORDER BY o.order_date DESC;
 This schema can serve as a foundation for an e‑commerce website or as a learning reference for database design best practices.
 =======
 # EcommerceDB
->>>>>>> 7749bb8ecb2c83efcbcaae41c65cc2598ae9da41
+
